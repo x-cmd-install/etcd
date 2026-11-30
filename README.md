@@ -14,11 +14,11 @@ x install etcd
 
 ## Code insight
 
-Total: **181,619** lines of code across **1199** files in the top 5 languages.
+Total: **181,636** lines of code across **1199** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 167,995 | 26,993 | 25,617 | 1096 |
+| Go | 168,012 | 26,993 | 25,618 | 1096 |
 | Json | 5,063 | 0 | 0 | 27 |
 | Sh | 3,018 | 1,107 | 717 | 57 |
 | Jsonnet | 1,667 | 14 | 14 | 10 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.4` (2026-11-19)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,671 · **Forks**: 10,639 · **Open issues**: 7,405 · **Contributors**: 1,012
+- **Stars**: 52,685 · **Forks**: 10,644 · **Open issues**: 7,408 · **Contributors**: 1,012
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10820 · **Open PRs**: 372 · **Closed issues**: 7208 · **Open issues**: 197 · **Commits**: 25461
+- **Releases**: 301 · **Merged PRs**: 10821 · **Open PRs**: 375 · **Closed issues**: 7208 · **Open issues**: 200 · **Commits**: 25463
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 69 | 137 | 26 | 63 | 93 |
-| last60d | 2026-09-30 | 6 | 129 | 177 | 42 | 81 | 189 |
-| 90d | 2026-08-31 | 9 | 175 | 208 | 53 | 96 | 253 |
-| last180d | 2026-06-02 | 15 | 373 | 281 | 83 | 133 | 533 |
-| 360d | 2025-12-04 | 35 | 793 | 343 | 180 | 148 | 1338 |
-| last720d | 2024-12-09 | 60 | 1836 | 363 | 511 | 172 | 3273 |
+| 30d | 2026-10-31 | 3 | 69 | 140 | 26 | 66 | 94 |
+| last60d | 2026-10-01 | 6 | 129 | 179 | 41 | 84 | 191 |
+| 90d | 2026-09-01 | 9 | 174 | 210 | 53 | 99 | 255 |
+| last180d | 2026-06-03 | 15 | 363 | 283 | 81 | 136 | 535 |
+| 360d | 2025-12-05 | 35 | 793 | 346 | 180 | 151 | 1340 |
+| last720d | 2024-12-10 | 60 | 1834 | 366 | 511 | 175 | 3273 |
 
 ## Release assets
 
@@ -78,24 +78,6 @@ Lowest-scoring checks:
 | [etcd-v3.7.4-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip) | 23.3 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.4/SHA256SUMS) | 676 B | `other` |
 
-## Distribution status
-
-Reported by **164** distros on [repology.org](https://repology.org/project/etcd). **21** are ✅ on the latest upstream release, **117** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.16` | 🪦 legacy |
-| Debian 14 | `3.5.16` | 🪦 legacy |
-| Debian 13 | `3.5.16` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4.30` | ⚠️ outdated |
-| Arch | `3.7.4` | ✅ latest |
-| Homebrew | `3.7.4` | ✅ latest |
-| Nix unstable | `3.7.4` | ✅ latest |
-| Void | `3.7.1` | ⚠️ outdated |
-| Alpine edge | `3.7.4` | ✅ latest |
-| openSUSE Tumbleweed | `3.7.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `etcd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:24:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:15:41Z._
