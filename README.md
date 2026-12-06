@@ -30,9 +30,9 @@ Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,698 · **Forks**: 10,652 · **Open issues**: 7,420 · **Contributors**: 1,016
+- **Stars**: 52,700 · **Forks**: 10,652 · **Open issues**: 7,421 · **Contributors**: 1,016
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10837 · **Open PRs**: 383 · **Closed issues**: 7210 · **Open issues**: 210 · **Commits**: 25481
+- **Releases**: 301 · **Merged PRs**: 10837 · **Open PRs**: 384 · **Closed issues**: 7210 · **Open issues**: 211 · **Commits**: 25481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 3 | 68 | 136 | 27 | 73 | 112 |
-| last60d | 2026-10-06 | 6 | 140 | 168 | 40 | 88 | 209 |
-| 90d | 2026-09-06 | 9 | 185 | 203 | 54 | 105 | 273 |
-| last180d | 2026-06-08 | 15 | 361 | 287 | 80 | 144 | 553 |
-| 360d | 2025-12-10 | 35 | 800 | 352 | 182 | 160 | 1358 |
-| last720d | 2024-12-15 | 60 | 1838 | 372 | 504 | 185 | 3260 |
+| 30d | 2026-11-06 | 3 | 68 | 135 | 12 | 71 | 60 |
+| last60d | 2026-10-07 | 6 | 138 | 168 | 40 | 89 | 184 |
+| 90d | 2026-09-07 | 9 | 184 | 201 | 54 | 105 | 251 |
+| last180d | 2026-06-09 | 15 | 357 | 288 | 80 | 145 | 531 |
+| 360d | 2025-12-11 | 35 | 798 | 353 | 182 | 161 | 1342 |
+| last720d | 2024-12-16 | 60 | 1832 | 373 | 504 | 186 | 3259 |
 
 ## Release assets
 
@@ -78,24 +78,6 @@ Lowest-scoring checks:
 | [etcd-v3.7.4-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip) | 23.3 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.4/SHA256SUMS) | 676 B | `other` |
 
-## Distribution status
-
-Reported by **165** distros on [repology.org](https://repology.org/project/etcd). **23** are ✅ on the latest upstream release, **117** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.16` | 🪦 legacy |
-| Debian 14 | `3.5.16` | 🪦 legacy |
-| Debian 13 | `3.5.16` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4.30` | ⚠️ outdated |
-| Arch | `3.7.4` | ✅ latest |
-| Homebrew | `3.7.4` | ✅ latest |
-| Nix unstable | `3.7.4` | ✅ latest |
-| Void | `3.7.1` | ⚠️ outdated |
-| Alpine edge | `3.7.4` | ✅ latest |
-| openSUSE Tumbleweed | `3.7.4` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `etcd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T01:30:03Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:29:28Z._
