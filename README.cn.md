@@ -14,11 +14,11 @@ x install etcd
 
 ## 代码洞察
 
-合计: **182,435** 行代码（覆盖前 5 种语言、共 **1199** 个文件）。
+合计: **182,792** 行代码（覆盖前 5 种语言、共 **1200** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 168,811 | 27,012 | 25,640 | 1096 |
+| Go | 169,156 | 27,057 | 25,704 | 1097 |
 | Json | 5,063 | 0 | 0 | 27 |
 | Sh | 3,018 | 1,107 | 717 | 57 |
 | Jsonnet | 1,667 | 14 | 14 | 10 |
@@ -30,9 +30,9 @@ x install etcd
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install etcd
 ## 发布
 
 - **最新版本**: `v3.7.4` (2026-11-19)
-- **最近提交**: 2026-12-04
+- **最近提交**: 2026-12-09
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 52,700 · **Fork**: 10,652 · **开放 issue**: 7,421 · **贡献者**: 1,016
+- **Star**: 52,716 · **Fork**: 10,656 · **开放 issue**: 7,424 · **贡献者**: 1,017
 
 ## 累计统计
 
-- **发布数**: 301 · **已合并 PR**: 10837 · **开放 PR**: 384 · **已关闭 issue**: 7210 · **开放 issue**: 211 · **提交数**: 25481
+- **发布数**: 301 · **已合并 PR**: 10854 · **开放 PR**: 394 · **已关闭 issue**: 7214 · **开放 issue**: 210 · **提交数**: 25500
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 3 | 68 | 135 | 12 | 71 | 60 |
-| last60d | 2026-10-07 | 6 | 138 | 168 | 40 | 89 | 184 |
-| 90d | 2026-09-07 | 9 | 184 | 201 | 54 | 105 | 251 |
-| last180d | 2026-06-09 | 15 | 357 | 288 | 80 | 145 | 531 |
-| 360d | 2025-12-11 | 35 | 798 | 353 | 182 | 161 | 1342 |
-| last720d | 2024-12-16 | 60 | 1832 | 373 | 504 | 186 | 3259 |
+| 30d | 2026-11-09 | 3 | 78 | 146 | 7 | 62 | 79 |
+| last60d | 2026-10-10 | 6 | 144 | 180 | 42 | 88 | 203 |
+| 90d | 2026-09-10 | 9 | 193 | 210 | 57 | 103 | 271 |
+| last180d | 2026-06-12 | 15 | 365 | 294 | 83 | 144 | 551 |
+| 360d | 2025-12-14 | 35 | 813 | 363 | 183 | 160 | 1362 |
+| last720d | 2024-12-19 | 60 | 1842 | 383 | 503 | 185 | 3258 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ etcd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T07:29:29Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T11:29:54Z._
