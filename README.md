@@ -14,13 +14,13 @@ x install etcd
 
 ## Code insight
 
-Total: **182,843** lines of code across **1200** files in the top 5 languages.
+Total: **182,878** lines of code across **1202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 169,207 | 27,066 | 25,711 | 1097 |
 | Json | 5,063 | 0 | 0 | 27 |
-| Sh | 3,018 | 1,107 | 717 | 57 |
+| Sh | 3,047 | 1,135 | 729 | 59 |
 | Jsonnet | 1,667 | 14 | 14 | 10 |
 | Svg | 1,394 | 7 | 0 | 9 |
 
@@ -30,8 +30,8 @@ Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.4` (2026-11-19)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,711 · **Forks**: 10,662 · **Open issues**: 7,431 · **Contributors**: 1,018
+- **Stars**: 52,713 · **Forks**: 10,663 · **Open issues**: 7,431 · **Contributors**: 1,019
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10868 · **Open PRs**: 397 · **Closed issues**: 7216 · **Open issues**: 215 · **Commits**: 25508
+- **Releases**: 301 · **Merged PRs**: 10872 · **Open PRs**: 402 · **Closed issues**: 7218 · **Open issues**: 213 · **Commits**: 25518
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 3 | 70 | 140 | 6 | 56 | 87 |
-| last60d | 2026-10-12 | 6 | 157 | 181 | 43 | 93 | 211 |
-| 90d | 2026-09-12 | 9 | 201 | 211 | 59 | 106 | 279 |
-| last180d | 2026-06-14 | 15 | 379 | 296 | 85 | 149 | 559 |
-| 360d | 2025-12-16 | 35 | 820 | 366 | 185 | 165 | 1370 |
-| last720d | 2024-12-21 | 60 | 1854 | 386 | 505 | 190 | 3259 |
+| 30d | 2026-11-12 | 3 | 68 | 142 | 7 | 54 | 96 |
+| last60d | 2026-10-13 | 6 | 155 | 185 | 44 | 91 | 221 |
+| 90d | 2026-09-13 | 9 | 204 | 216 | 60 | 105 | 290 |
+| last180d | 2026-06-15 | 15 | 383 | 301 | 86 | 146 | 570 |
+| 360d | 2025-12-17 | 35 | 821 | 371 | 186 | 162 | 1381 |
+| last720d | 2024-12-22 | 60 | 1858 | 391 | 507 | 188 | 3264 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:13:41Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:03:34Z._
