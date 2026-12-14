@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.4` (2026-11-19)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,719 · **Forks**: 10,664 · **Open issues**: 7,432 · **Contributors**: 1,019
+- **Stars**: 52,726 · **Forks**: 10,665 · **Open issues**: 7,432 · **Contributors**: 1,019
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10872 · **Open PRs**: 404 · **Closed issues**: 7218 · **Open issues**: 214 · **Commits**: 25518
+- **Releases**: 301 · **Merged PRs**: 10879 · **Open PRs**: 398 · **Closed issues**: 7218 · **Open issues**: 214 · **Commits**: 25522
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 65 | 143 | 6 | 55 | 77 |
-| last60d | 2026-10-14 | 6 | 153 | 183 | 44 | 91 | 202 |
-| 90d | 2026-09-14 | 9 | 202 | 218 | 60 | 106 | 277 |
-| last180d | 2026-06-16 | 15 | 382 | 301 | 85 | 147 | 557 |
-| 360d | 2025-12-18 | 32 | 819 | 373 | 185 | 163 | 1351 |
-| last720d | 2024-12-23 | 60 | 1856 | 393 | 507 | 189 | 3264 |
+| 30d | 2026-11-14 | 3 | 71 | 135 | 6 | 55 | 81 |
+| last60d | 2026-10-15 | 6 | 158 | 176 | 44 | 90 | 206 |
+| 90d | 2026-09-15 | 9 | 209 | 212 | 59 | 105 | 281 |
+| last180d | 2026-06-17 | 15 | 389 | 295 | 85 | 147 | 561 |
+| 360d | 2025-12-19 | 32 | 823 | 367 | 185 | 163 | 1355 |
+| last720d | 2024-12-24 | 60 | 1862 | 387 | 507 | 189 | 3265 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:41:19Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:12Z._
