@@ -14,11 +14,11 @@ x install etcd
 
 ## Code insight
 
-Total: **182,878** lines of code across **1202** files in the top 5 languages.
+Total: **182,900** lines of code across **1202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 169,207 | 27,066 | 25,711 | 1097 |
+| Go | 169,229 | 27,072 | 25,715 | 1097 |
 | Json | 5,063 | 0 | 0 | 27 |
 | Sh | 3,047 | 1,135 | 729 | 59 |
 | Jsonnet | 1,667 | 14 | 14 | 10 |
@@ -30,9 +30,9 @@ Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.4` (2026-11-19)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,726 · **Forks**: 10,665 · **Open issues**: 7,432 · **Contributors**: 1,019
+- **Stars**: 52,736 · **Forks**: 10,668 · **Open issues**: 7,436 · **Contributors**: 1,020
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10879 · **Open PRs**: 398 · **Closed issues**: 7218 · **Open issues**: 214 · **Commits**: 25522
+- **Releases**: 301 · **Merged PRs**: 10882 · **Open PRs**: 410 · **Closed issues**: 7218 · **Open issues**: 218 · **Commits**: 25528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 71 | 135 | 6 | 55 | 81 |
-| last60d | 2026-10-15 | 6 | 158 | 176 | 44 | 90 | 206 |
-| 90d | 2026-09-15 | 9 | 209 | 212 | 59 | 105 | 281 |
-| last180d | 2026-06-17 | 15 | 389 | 295 | 85 | 147 | 561 |
-| 360d | 2025-12-19 | 32 | 823 | 367 | 185 | 163 | 1355 |
-| last720d | 2024-12-24 | 60 | 1862 | 387 | 507 | 189 | 3265 |
+| 30d | 2026-11-15 | 3 | 74 | 144 | 6 | 58 | 87 |
+| last60d | 2026-10-16 | 6 | 155 | 188 | 44 | 94 | 212 |
+| 90d | 2026-09-16 | 9 | 212 | 223 | 59 | 108 | 287 |
+| last180d | 2026-06-18 | 15 | 387 | 306 | 85 | 151 | 567 |
+| 360d | 2025-12-20 | 32 | 826 | 379 | 185 | 167 | 1361 |
+| last720d | 2024-12-25 | 60 | 1865 | 399 | 505 | 193 | 3268 |
 
 ## Release assets
 
@@ -78,6 +78,24 @@ Lowest-scoring checks:
 | [etcd-v3.7.4-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip) | 23.3 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.4/SHA256SUMS) | 676 B | `other` |
 
+## Distribution status
+
+Reported by **168** distros on [repology.org](https://repology.org/project/etcd). **28** are ✅ on the latest upstream release, **117** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `3.5.30` | ⚠️ outdated |
+| Debian 14 | `3.5.30` | ⚠️ outdated |
+| Debian 13 | `3.5.16` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.5.16` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `3.4.30` | ⚠️ outdated |
+| Arch | `3.7.4` | ✅ latest |
+| Homebrew | `3.7.4` | ✅ latest |
+| Nix unstable | `3.7.4` | ✅ latest |
+| Void | `3.7.1` | ⚠️ outdated |
+| Alpine edge | `3.7.4` | ✅ latest |
+| openSUSE Tumbleweed | `3.7.4` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `etcd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +105,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:11:12Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:43:36Z._
