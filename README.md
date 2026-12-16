@@ -14,11 +14,11 @@ x install etcd
 
 ## Code insight
 
-Total: **182,900** lines of code across **1202** files in the top 5 languages.
+Total: **182,961** lines of code across **1202** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 169,229 | 27,072 | 25,715 | 1097 |
+| Go | 169,290 | 27,078 | 25,721 | 1097 |
 | Json | 5,063 | 0 | 0 | 27 |
 | Sh | 3,047 | 1,135 | 729 | 59 |
 | Jsonnet | 1,667 | 14 | 14 | 10 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
 
@@ -42,59 +42,41 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v3.7.4` (2026-11-19)
-- **Last commit**: 2026-12-15
+- **Latest**: `v3.7.5` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,736 · **Forks**: 10,668 · **Open issues**: 7,436 · **Contributors**: 1,020
+- **Stars**: 52,739 · **Forks**: 10,667 · **Open issues**: 7,437 · **Contributors**: 1,020
 
 ## Totals (cumulative)
 
-- **Releases**: 301 · **Merged PRs**: 10882 · **Open PRs**: 410 · **Closed issues**: 7218 · **Open issues**: 218 · **Commits**: 25528
+- **Releases**: 304 · **Merged PRs**: 10885 · **Open PRs**: 403 · **Closed issues**: 7219 · **Open issues**: 218 · **Commits**: 25535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 74 | 144 | 6 | 58 | 87 |
-| last60d | 2026-10-16 | 6 | 155 | 188 | 44 | 94 | 212 |
-| 90d | 2026-09-16 | 9 | 212 | 223 | 59 | 108 | 287 |
-| last180d | 2026-06-18 | 15 | 387 | 306 | 85 | 151 | 567 |
-| 360d | 2025-12-20 | 32 | 826 | 379 | 185 | 167 | 1361 |
-| last720d | 2024-12-25 | 60 | 1865 | 399 | 505 | 193 | 3268 |
+| 30d | 2026-11-16 | 6 | 74 | 134 | 4 | 57 | 94 |
+| last60d | 2026-10-17 | 9 | 156 | 180 | 41 | 94 | 219 |
+| 90d | 2026-09-17 | 12 | 214 | 214 | 60 | 107 | 294 |
+| last180d | 2026-06-19 | 18 | 390 | 297 | 85 | 151 | 574 |
+| 360d | 2025-12-21 | 35 | 827 | 371 | 185 | 167 | 1368 |
+| last720d | 2024-12-26 | 63 | 1867 | 391 | 505 | 193 | 3275 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [etcd-v3.7.4-darwin-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-darwin-amd64.zip) | 23.3 MiB | `native/darwin/x64` |
-| [etcd-v3.7.4-darwin-arm64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-darwin-arm64.zip) | 21.8 MiB | `native/darwin/arm64` |
-| [etcd-v3.7.4-linux-amd64.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-linux-amd64.tar.gz) | 22.8 MiB | `native/linux/x64` |
-| [etcd-v3.7.4-linux-arm64.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-linux-arm64.tar.gz) | 20.9 MiB | `native/linux/arm64` |
-| [etcd-v3.7.4-linux-ppc64le.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-linux-ppc64le.tar.gz) | 21.1 MiB | `native/unknown` |
-| [etcd-v3.7.4-linux-s390x.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-linux-s390x.tar.gz) | 22.5 MiB | `native/unknown` |
-| [etcd-v3.7.4-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip) | 23.3 MiB | `native/win/x64` |
-| [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.4/SHA256SUMS) | 676 B | `other` |
-
-## Distribution status
-
-Reported by **168** distros on [repology.org](https://repology.org/project/etcd). **28** are ✅ on the latest upstream release, **117** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.30` | ⚠️ outdated |
-| Debian 14 | `3.5.30` | ⚠️ outdated |
-| Debian 13 | `3.5.16` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4.30` | ⚠️ outdated |
-| Arch | `3.7.4` | ✅ latest |
-| Homebrew | `3.7.4` | ✅ latest |
-| Nix unstable | `3.7.4` | ✅ latest |
-| Void | `3.7.1` | ⚠️ outdated |
-| Alpine edge | `3.7.4` | ✅ latest |
-| openSUSE Tumbleweed | `3.7.4` | ✅ latest |
+| [etcd-v3.7.5-darwin-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-amd64.zip) | 23.4 MiB | `native/darwin/x64` |
+| [etcd-v3.7.5-darwin-arm64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-arm64.zip) | 21.9 MiB | `native/darwin/arm64` |
+| [etcd-v3.7.5-linux-amd64.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-amd64.tar.gz) | 22.9 MiB | `native/linux/x64` |
+| [etcd-v3.7.5-linux-arm64.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-arm64.tar.gz) | 21.0 MiB | `native/linux/arm64` |
+| [etcd-v3.7.5-linux-ppc64le.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-ppc64le.tar.gz) | 21.1 MiB | `native/unknown` |
+| [etcd-v3.7.5-linux-s390x.tar.gz](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-s390x.tar.gz) | 22.6 MiB | `native/unknown` |
+| [etcd-v3.7.5-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip) | 23.4 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.5/SHA256SUMS) | 676 B | `other` |
 
 ## Improve this data
 
@@ -105,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:43:36Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:26:12Z._
