@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 24534365,
       "digest": "sha256:ad1349e367ea960e42d8a13921bec96ed6295024f57a4c287a2a27a73c38495a",
-      "download_count": 382,
+      "download_count": 452,
       "created_at": "2026-12-16T00:37:18Z",
       "updated_at": "2026-12-16T00:37:20Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 22931492,
       "digest": "sha256:a081a6600666139ead6de9b0bc60e05781d59735f910e48c1bd447a4e530f7e1",
-      "download_count": 496,
+      "download_count": 617,
       "created_at": "2026-12-16T00:37:14Z",
       "updated_at": "2026-12-16T00:37:17Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 23996548,
       "digest": "sha256:c94423a71b2fd7ce4f291968ae7d7bc76194ee16b99d2d8a83001f25f64712b4",
-      "download_count": 7336,
+      "download_count": 9786,
       "created_at": "2026-12-16T00:37:07Z",
       "updated_at": "2026-12-16T00:37:09Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 21970947,
       "digest": "sha256:f213bf7cad661ff125d07dae8f9453425861a214e27946eab7d71babba20b9db",
-      "download_count": 1068,
+      "download_count": 1366,
       "created_at": "2026-12-16T00:37:04Z",
       "updated_at": "2026-12-16T00:37:06Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 22147639,
       "digest": "sha256:037bda0ae81dee584a65c874f4176a3566d24eb1d3468ad7c903888d559940fb",
-      "download_count": 181,
+      "download_count": 225,
       "created_at": "2026-12-16T00:37:01Z",
       "updated_at": "2026-12-16T00:37:02Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-ppc64le.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 23685005,
       "digest": "sha256:8eebdce12179928e4fd5264c2a3ae59c41da9366de10ce52459abb5fc5dd56ce",
-      "download_count": 180,
+      "download_count": 216,
       "created_at": "2026-12-16T00:36:57Z",
       "updated_at": "2026-12-16T00:36:59Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-s390x.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 24518734,
       "digest": "sha256:48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b",
-      "download_count": 830,
+      "download_count": 997,
       "created_at": "2026-12-16T00:37:10Z",
       "updated_at": "2026-12-16T00:37:13Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 676,
       "digest": "sha256:8b0a7b01cb6d03b7a47ce1e001c011de91791465afe235546206e2e70a4cfbe3",
-      "download_count": 1389,
+      "download_count": 1622,
       "created_at": "2026-12-16T00:37:22Z",
       "updated_at": "2026-12-16T00:37:22Z",
       "browser_download_url": "https://github.com/etcd-io/etcd/releases/download/v3.7.5/SHA256SUMS"
