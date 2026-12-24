@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,834 · **Forks**: 10,705 · **Open issues**: 7,443 · **Contributors**: 1,020
+- **Stars**: 52,842 · **Forks**: 10,706 · **Open issues**: 7,443 · **Contributors**: 1,020
 
 ## Totals (cumulative)
 
-- **Releases**: 304 · **Merged PRs**: 10903 · **Open PRs**: 418 · **Closed issues**: 7224 · **Open issues**: 219 · **Commits**: 25558
+- **Releases**: 304 · **Merged PRs**: 10903 · **Open PRs**: 420 · **Closed issues**: 7224 · **Open issues**: 219 · **Commits**: 25558
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 3 | 79 | 116 | 6 | 39 | 87 |
-| last60d | 2026-10-24 | 6 | 157 | 187 | 40 | 89 | 211 |
-| 90d | 2026-09-24 | 9 | 217 | 230 | 58 | 107 | 305 |
-| last180d | 2026-06-26 | 18 | 403 | 310 | 88 | 152 | 577 |
-| 360d | 2025-12-28 | 35 | 840 | 387 | 188 | 168 | 1383 |
-| last720d | 2025-01-02 | 63 | 1880 | 407 | 507 | 194 | 3287 |
+| 30d | 2026-11-24 | 3 | 72 | 115 | 6 | 36 | 87 |
+| last60d | 2026-10-25 | 6 | 157 | 188 | 40 | 89 | 211 |
+| 90d | 2026-09-25 | 9 | 217 | 231 | 58 | 107 | 305 |
+| last180d | 2026-06-27 | 18 | 403 | 312 | 88 | 152 | 577 |
+| 360d | 2025-12-29 | 35 | 840 | 389 | 188 | 168 | 1383 |
+| last720d | 2025-01-03 | 63 | 1879 | 409 | 507 | 194 | 3286 |
 
 ## Release assets
 
@@ -78,24 +78,6 @@ Lowest-scoring checks:
 | [etcd-v3.7.5-windows-amd64.zip](https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip) | 23.4 MiB | `native/win/x64` |
 | [SHA256SUMS](https://github.com/etcd-io/etcd/releases/download/v3.7.5/SHA256SUMS) | 676 B | `other` |
 
-## Distribution status
-
-Reported by **168** distros on [repology.org](https://repology.org/project/etcd). **17** are ✅ on the latest upstream release, **128** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.30` | ⚠️ outdated |
-| Debian 14 | `3.5.30` | ⚠️ outdated |
-| Debian 13 | `3.5.16` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.5.16` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `3.4.30` | ⚠️ outdated |
-| Arch | `3.7.5` | ✅ latest |
-| Homebrew | `3.7.5` | ✅ latest |
-| Nix unstable | `3.7.4` | ⚠️ outdated |
-| Void | `3.7.1` | ⚠️ outdated |
-| Alpine edge | `3.7.5` | ✅ latest |
-| openSUSE Tumbleweed | `3.7.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `etcd` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -105,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:54:42Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:10:38Z._
