@@ -30,8 +30,8 @@ Overall score: **7 / 10**
 
 Lowest-scoring checks:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.7.5` (2026-12-16)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-28
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 52,891 · **Forks**: 10,712 · **Open issues**: 7,458 · **Contributors**: 1,020
+- **Stars**: 52,901 · **Forks**: 10,716 · **Open issues**: 7,463 · **Contributors**: 1,020
 
 ## Totals (cumulative)
 
-- **Releases**: 304 · **Merged PRs**: 10903 · **Open PRs**: 436 · **Closed issues**: 7226 · **Open issues**: 232 · **Commits**: 25558
+- **Releases**: 304 · **Merged PRs**: 10904 · **Open PRs**: 440 · **Closed issues**: 7226 · **Open issues**: 237 · **Commits**: 25560
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 69 | 89 | 6 | 46 | 71 |
-| last60d | 2026-10-29 | 6 | 148 | 204 | 39 | 103 | 201 |
-| 90d | 2026-09-29 | 9 | 213 | 239 | 55 | 120 | 292 |
-| last180d | 2026-07-01 | 18 | 390 | 328 | 85 | 161 | 561 |
-| 360d | 2026-01-02 | 35 | 835 | 404 | 190 | 181 | 1357 |
-| last720d | 2025-01-07 | 63 | 1873 | 425 | 508 | 207 | 3285 |
+| 30d | 2026-11-29 | 3 | 69 | 88 | 5 | 49 | 73 |
+| last60d | 2026-10-30 | 6 | 148 | 207 | 39 | 107 | 203 |
+| 90d | 2026-09-30 | 9 | 212 | 243 | 55 | 125 | 294 |
+| last180d | 2026-07-02 | 16 | 390 | 332 | 85 | 166 | 563 |
+| 360d | 2026-01-03 | 35 | 834 | 408 | 190 | 186 | 1359 |
+| last720d | 2025-01-08 | 63 | 1872 | 429 | 505 | 212 | 3284 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:11:06Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:13:46Z._

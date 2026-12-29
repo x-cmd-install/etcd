@@ -30,8 +30,8 @@ x install etcd
 
 评分最低的几项:
 
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
@@ -43,27 +43,27 @@ x install etcd
 ## 发布
 
 - **最新版本**: `v3.7.5` (2026-12-16)
-- **最近提交**: 2026-12-22
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 52,891 · **Fork**: 10,712 · **开放 issue**: 7,458 · **贡献者**: 1,020
+- **Star**: 52,901 · **Fork**: 10,716 · **开放 issue**: 7,463 · **贡献者**: 1,020
 
 ## 累计统计
 
-- **发布数**: 304 · **已合并 PR**: 10903 · **开放 PR**: 436 · **已关闭 issue**: 7226 · **开放 issue**: 232 · **提交数**: 25558
+- **发布数**: 304 · **已合并 PR**: 10904 · **开放 PR**: 440 · **已关闭 issue**: 7226 · **开放 issue**: 237 · **提交数**: 25560
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 69 | 89 | 6 | 46 | 71 |
-| last60d | 2026-10-29 | 6 | 148 | 204 | 39 | 103 | 201 |
-| 90d | 2026-09-29 | 9 | 213 | 239 | 55 | 120 | 292 |
-| last180d | 2026-07-01 | 18 | 390 | 328 | 85 | 161 | 561 |
-| 360d | 2026-01-02 | 35 | 835 | 404 | 190 | 181 | 1357 |
-| last720d | 2025-01-07 | 63 | 1873 | 425 | 508 | 207 | 3285 |
+| 30d | 2026-11-29 | 3 | 69 | 88 | 5 | 49 | 73 |
+| last60d | 2026-10-30 | 6 | 148 | 207 | 39 | 107 | 203 |
+| 90d | 2026-09-30 | 9 | 212 | 243 | 55 | 125 | 294 |
+| last180d | 2026-07-02 | 16 | 390 | 332 | 85 | 166 | 563 |
+| 360d | 2026-01-03 | 35 | 834 | 408 | 190 | 186 | 1359 |
+| last720d | 2025-01-08 | 63 | 1872 | 429 | 505 | 212 | 3284 |
 
 ## Release 资产
 
@@ -87,4 +87,4 @@ etcd 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T06:11:08Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:13:47Z._
