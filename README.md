@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 52,935 · **Forks**: 10,725 · **Open issues**: 7,478 · **Contributors**: 1,020
+- **Stars**: 52,942 · **Forks**: 10,725 · **Open issues**: 7,482 · **Contributors**: 1,020
 
 ## Totals (cumulative)
 
-- **Releases**: 304 · **Merged PRs**: 10904 · **Open PRs**: 461 · **Closed issues**: 7227 · **Open issues**: 251 · **Commits**: 25560
+- **Releases**: 304 · **Merged PRs**: 10904 · **Open PRs**: 464 · **Closed issues**: 7227 · **Open issues**: 255 · **Commits**: 25560
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 3 | 62 | 112 | 6 | 61 | 73 |
-| last60d | 2026-11-02 | 6 | 138 | 227 | 40 | 119 | 203 |
-| 90d | 2026-10-03 | 9 | 210 | 258 | 55 | 137 | 294 |
-| last180d | 2026-07-05 | 16 | 388 | 352 | 86 | 180 | 563 |
-| 360d | 2026-01-06 | 35 | 830 | 429 | 190 | 200 | 1359 |
-| last720d | 2025-01-11 | 63 | 1850 | 450 | 504 | 226 | 3260 |
+| 30d | 2026-12-03 | 3 | 58 | 111 | 6 | 63 | 73 |
+| last60d | 2026-11-03 | 6 | 137 | 228 | 40 | 122 | 203 |
+| 90d | 2026-10-04 | 9 | 208 | 260 | 54 | 140 | 294 |
+| last180d | 2026-07-06 | 16 | 387 | 354 | 86 | 184 | 563 |
+| 360d | 2026-01-07 | 35 | 829 | 432 | 190 | 204 | 1359 |
+| last720d | 2025-01-12 | 63 | 1850 | 453 | 504 | 230 | 3255 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for etcd lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:42:53Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:59:15Z._
